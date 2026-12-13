@@ -1481,8 +1481,6 @@
     .rq-conf { display: inline-block; margin-left: 6px; padding: 2px 7px; border-radius: 9px; background: #fff4e5; color: #b45309; font-size: 9.5px; font-weight: 800; letter-spacing: .3px; white-space: nowrap; }
     .prc .rq-conf { position: absolute; top: 20px; right: 14px; margin: 0; }
     .prc.five.ten .kr { position: relative; }
-    .slide[data-pm="rq-cd"] .ev-note { align-self: flex-start; display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 9px; border-radius: 11px; background: #d5f2e6; color: #076b54; font-size: 11px; font-weight: 700; }
-    .slide[data-pm="rq-cd"] .ev-note svg { width: 12px; height: 12px; }
     /* Requirement 1 update: the callout beside the badge, then the cutoff slide */
     .rq-more { border: 0; font-family: inherit; cursor: pointer; display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
     .rq-more:hover { background: #fde3c0; }
@@ -1545,7 +1543,8 @@
     .esd-fix span { font-size: 12px; color: #4b5563; }
     .esd-fix em { font-style: normal; display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 9px; background: var(--ay-primary); color: #fff; font-size: 10.5px; font-weight: 700; vertical-align: 2px; }
     .esd-src { margin: 10px 0 0; font-size: 11px; color: var(--ay-gray); }
-    .slide[data-pm="cas"] .slide-inner.insights { padding-top: 120px; }
+    .slide[data-pm="cas"] .slide-inner.insights, .slide[data-pm="rq-cd"] .slide-inner.insights { padding-top: 120px; }
+    .slide[data-pm="cas"] .cas-tl { align-self: center; }
     .cas-tl { position: relative; }
     .cas-tl::before { content: ""; position: absolute; left: 18px; top: 20px; bottom: 30px; border-left: 2px solid #d5e3ef; }
     .cas-e { position: relative; display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 14px; padding: 8px 0; }
@@ -2351,8 +2350,8 @@
       </div>
       <div class="slide-inner insights">
         <div class="cas">
-          <div class="cas-tl"><div class="cas-e  pmk-in" style="--d:0.30s"><i><i data-lucide="phone"></i></i><div><small>15 April 2026</small><b>Telemarketing</b><span>Before creation</span></div></div><div class="cas-e  pmk-in" style="--d:0.65s"><i><i data-lucide="crown"></i></i><div><small>18 June 2026</small><b>Opportunity created</b><span>It is still at P0</span></div></div><div class="cas-e bad pmk-in" style="--d:1.00s"><i><i data-lucide="calendar-x"></i></i><div><small>31 October 2026</small><b>Estimated Sign Date passed</b><span>Nobody changed it</span></div></div><div class="cas-e bad pmk-in" style="--d:1.35s"><i><i data-lucide="file-text"></i></i><div><small>1 December 2026</small><b>Whitepaper downloaded</b><span>Ignored by Salesforce</span></div></div><div class="cas-e bad pmk-in" style="--d:1.70s"><i><i data-lucide="video"></i></i><div><small>2 December 2026</small><b>Webinar attended</b><span>Ignored by Salesforce</span></div></div><div class="cas-e good pmk-in" style="--d:2.05s"><i><i data-lucide="calendar-check"></i></i><div><small>11 December 2026</small><b>Date moved to 31 Dec</b><span>Both campaigns come back in the same second</span></div></div></div>
-          <div class="cas-q"><div class="no pmk-in" style="--d:2.7s"><small>KR2 cut at creation</small><b>1 campaign of 3</b><span>The whitepaper and the webinar do not count, although nothing is sold yet.</span></div><div class="yes pmk-in" style="--d:3.3s"><small>KR2 cut at the end of P0</small><b>3 campaigns of 3</b><span>Everything that fed the opportunity before P1 counts, at 33% each.</span></div></div>
+          <div class="cas-tl"><div class="cas-e  pmk-in" style="--d:0.30s"><i><i data-lucide="phone"></i></i><div><small>15 April 2026</small><b>Telemarketing</b><span>Before creation</span></div></div><div class="cas-e  pmk-in" style="--d:0.65s"><i><i data-lucide="crown"></i></i><div><small>18 June 2026</small><b>Opportunity created</b><span>It is still at P0</span></div></div><div class="cas-e  pmk-in" style="--d:1.00s"><i><i data-lucide="file-text"></i></i><div><small>1 December 2026</small><b>Whitepaper downloaded</b><span>After creation, still at P0</span></div></div><div class="cas-e  pmk-in" style="--d:1.35s"><i><i data-lucide="video"></i></i><div><small>2 December 2026</small><b>Webinar attended</b><span>After creation, still at P0</span></div></div></div>
+          <div class="cas-q"><div class="no pmk-in" style="--d:2.0s"><small>KR2 cut at creation</small><b>1 campaign of 3</b><span>The whitepaper and the webinar do not count, although nothing is sold yet.</span></div><div class="yes pmk-in" style="--d:2.6s"><small>KR2 cut at the end of P0</small><b>3 campaigns of 3</b><span>Everything that fed the opportunity before P1 counts, at 33% each.</span></div></div>
           <p class="cas-src">Real case, Salesforce, read on 11 Dec 2026.</p>
         </div>
       </div>
@@ -2606,18 +2605,10 @@
         <div class="ks">An open opportunity keeps a future Estimated Sign Date, or its new campaigns do not count.</div>
       </div>
       <div class="slide-inner insights">
-        <div class="rq">
-          <div class="rq-col now pmk-in" style="--d:.1s">
-            <div class="rq-story pmk-fade" style="--d:.3s"><span class="rq-tag now"><i data-lucide="circle-alert"></i>Today</span>The opportunity is still open, but its date has passed. Claire Martin joins two campaigns, and neither counts.</div>
-            <div class="sfo pmk-lit" style="--d:0.5s"><div class="sfo-h"><span class="sfo-ic"><i data-lucide="crown"></i></span><div><div class="sfo-k">Opportunity · P0 · open</div><div class="sfo-n">Entreprise SA</div><div class="sfo-s">Estimated Sign Date · <b>31 Oct 2026</b></div></div></div><div class="sfo-lh ltv-lh"><span>Campaign Influence (1)</span><span class="ltv-open pmk-pop" style="--d:1.4s">Date passed</span></div><div class="sfo-list"><div class="sfo-r pmk-row" style="--d:0.8s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Telemarketing</span><em>Apr 2026 · 100%</em></div><div class="sfo-mk pmk-fade" style="--d:1.2s"><span>Date passed · 31 Oct 2026</span></div><div class="sfo-r pmk-row ltv-no" style="--d:1.6s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Whitepaper</span><em>1 Dec 2026 · not counted</em></div><div class="sfo-r pmk-row ltv-no" style="--d:2.0s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Webinar</span><em>2 Dec 2026 · not counted</em></div></div></div>
-            <div class="rq-fact pmk-in" style="--d:2.8s"><b>132 of 1,057</b><span>open opportunities linked to a 2026 France campaign lose at least one, their date having passed</span></div>
-          </div>
-          <div class="rq-mid"><span class="aa pmk-fade" style="--d:4.2s">&rarr;</span></div>
-          <div class="rq-col fix pmk-in" style="--d:4.2s">
-            <div class="rq-story pmk-fade" style="--d:4.4s"><span class="rq-tag fix"><i data-lucide="circle-check"></i>Requirement</span>The salesperson keeps the date current, and an alert warns them once it passes. The missing campaigns come back.</div>
-            <div class="sfo pmk-lit" style="--d:4.6s"><div class="sfo-h"><span class="sfo-ic"><i data-lucide="crown"></i></span><div><div class="sfo-k">Opportunity · P0 · open</div><div class="sfo-n">Entreprise SA</div><div class="sfo-s">Estimated Sign Date · <b>31 Dec 2026</b></div></div></div><div class="sfo-lh ltv-lh"><span>Campaign Influence (3)</span><span class="ltv-flock pmk-pop" style="--d:5.5s">Date current</span></div><div class="sfo-list"><div class="sfo-r pmk-row" style="--d:4.9s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Telemarketing</span><em>Apr 2026 · 33%</em></div><div class="sfo-r pmk-row" style="--d:5.2s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Whitepaper</span><em>1 Dec 2026 · 33%</em></div><div class="sfo-r pmk-row" style="--d:5.5s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Webinar</span><em>2 Dec 2026 · 33%</em></div></div></div>
-            <span class="ev-note pmk-pop" style="--d:6.3s"><i data-lucide="circle-check"></i>Stops at signature (P4), at loss or at this date</span>
-          </div>
+        <div class="cas">
+          <div class="cas-tl"><div class="cas-e  pmk-in" style="--d:0.30s"><i><i data-lucide="phone"></i></i><div><small>15 April 2026</small><b>Telemarketing</b><span>Before creation</span></div></div><div class="cas-e  pmk-in" style="--d:0.65s"><i><i data-lucide="crown"></i></i><div><small>18 June 2026</small><b>Opportunity created</b><span>It is still at P0</span></div></div><div class="cas-e bad pmk-in" style="--d:1.00s"><i><i data-lucide="calendar-x"></i></i><div><small>31 October 2026</small><b>Estimated Sign Date passed</b><span>Nobody changed it</span></div></div><div class="cas-e bad pmk-in" style="--d:1.35s"><i><i data-lucide="file-text"></i></i><div><small>1 December 2026</small><b>Whitepaper downloaded</b><span>Not counted, the date has passed</span></div></div><div class="cas-e bad pmk-in" style="--d:1.70s"><i><i data-lucide="video"></i></i><div><small>2 December 2026</small><b>Webinar attended</b><span>Not counted, the date has passed</span></div></div><div class="cas-e good pmk-in" style="--d:2.05s"><i><i data-lucide="calendar-check"></i></i><div><small>11 December 2026</small><b>Date moved to 31 Dec</b><span>Both campaigns come back in the same second</span></div></div></div>
+          <div class="cas-q"><div class="no pmk-in" style="--d:2.7s"><small>Today</small><b>132 of 1,057</b><span>open opportunities linked to a 2026 France campaign lose at least one campaign, because their date has passed.</span></div><div class="yes pmk-in" style="--d:3.3s"><small>Requirement</small><b>A date always ahead</b><span>The salesperson keeps the date current, and an alert warns them once it passes. The missing campaigns come back.</span></div></div>
+          <p class="cas-src">Real case, Salesforce, read on 11 Dec 2026.</p>
         </div>
       </div>
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
