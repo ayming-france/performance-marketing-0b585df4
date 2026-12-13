@@ -1473,6 +1473,98 @@
     .prc.five.seven .kr:nth-child(4) { grid-column: span 2; }
     .prc.five.seven .kh { font-size: 17px; }
     .prc.five.seven .ks { font-size: 12px; }
+    .prc.five.ten { grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 1180px; gap: 14px; }
+    .prc.five.ten .kr, .prc.five.ten .kr:nth-child(4) { grid-column: span 1; height: 226px; padding: 14px 14px; }
+    .prc.five.ten .kh { font-size: 16px; }
+    .prc.five.ten .kl { font-size: 11px; white-space: nowrap; }
+    .prc.five.ten .kl b { letter-spacing: .4px; }
+    .rq-conf { display: inline-block; margin-left: 6px; padding: 2px 7px; border-radius: 9px; background: #fff4e5; color: #b45309; font-size: 9.5px; font-weight: 800; letter-spacing: .3px; white-space: nowrap; }
+    .prc .rq-conf { position: absolute; top: 20px; right: 14px; margin: 0; }
+    .prc.five.ten .kr { position: relative; }
+    .slide[data-pm="rq-cd"] .ev-note { align-self: flex-start; display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 9px; border-radius: 11px; background: #d5f2e6; color: #076b54; font-size: 11px; font-weight: 700; }
+    .slide[data-pm="rq-cd"] .ev-note svg { width: 12px; height: 12px; }
+    /* Requirement 1 update: the callout beside the badge, then the cutoff slide */
+    .rq-more { border: 0; font-family: inherit; cursor: pointer; display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
+    .rq-more:hover { background: #fde3c0; }
+    .rq-more:focus-visible { outline: 2px solid #b45309; outline-offset: 2px; }
+    .rq-more svg { width: 11px; height: 11px; transition: transform .2s ease; }
+    .rq-more[aria-expanded="true"] svg { transform: rotate(180deg); }
+    .rq-upd { position: absolute; top: calc(100% + 6px); left: 0; width: 520px; box-sizing: border-box; background: #fff; border: 1px solid #f6c9a8; border-radius: 14px; box-shadow: 0 14px 40px rgba(0,30,60,.22); padding: 18px 20px; text-align: left; z-index: 20; }
+    .rq-upd[hidden] { display: none; }
+    .rq-upd small { display: block; margin-bottom: 5px; font-size: 11px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; color: #b45309; }
+    .rq-upd b { display: block; font-size: 19px; font-weight: 800; color: var(--ay-dark); line-height: 1.3; margin-bottom: 6px; }
+    .rq-upd span { display: block; font-size: 14px; line-height: 1.5; color: #374151; }
+    .cut { width: 100%; max-width: 1100px; margin: 0 auto; text-align: left; }
+    .slide[data-pm="cut"] .slide-inner.insights { padding-top: 120px; }
+    .cut h2 { margin: 0 0 14px; font-size: 21px; font-weight: 800; color: var(--ay-dark); }
+    .cut-r { display: grid; grid-template-columns: 290px minmax(0, 1fr) 130px; gap: 24px; align-items: center; padding: 11px 18px; border-top: 1px solid #e5edf4; }
+    .cut-r.th { padding: 0 18px 7px; border-top: 0; font-size: 12px; font-weight: 700; color: var(--ay-gray); }
+    .cut-r > :last-child { text-align: right; }
+    .cut-n b { display: block; font-size: 16px; font-weight: 800; color: var(--ay-dark); }
+    .cut-n span { font-size: 12.5px; color: var(--ay-gray); }
+    .cut-bar { display: flex; align-items: center; gap: 12px; }
+    .cut-bar i { height: 24px; border-radius: 6px; background: var(--ay-primary); width: calc((100% - 74px) * var(--w) / 100); transform-origin: left center; }
+    .cut-r.prod .cut-bar i { background: var(--ay-dark); }
+    .cut-bar b, .cut-v { font-size: 19px; font-weight: 800; color: var(--ay-dark); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .cut-b { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+    .cut-b > div { background: #eaf3fc; border-radius: 12px; padding: 13px 16px; }
+    .cut-b b { display: flex; align-items: center; gap: 7px; font-size: 15px; font-weight: 800; color: var(--ay-dark); margin-bottom: 4px; }
+    .cut-b svg { width: 16px; height: 16px; color: var(--ay-primary); flex: none; }
+    .cut-b span { font-size: 13px; line-height: 1.45; color: #4b5563; }
+    .cut-r { padding: 5px 18px; }
+    .cut-n { display: flex; align-items: baseline; gap: 10px; white-space: nowrap; }
+    .cut-r.cur .cut-bar i { background: #f59e0b; }
+    .cas { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 28px; width: 100%; max-width: 1100px; margin: 0 auto; text-align: left; }
+    .esd { width: 100%; max-width: 1100px; margin: 0 auto; text-align: left; }
+    .slide[data-pm="esd"] .slide-inner.insights { padding-top: 112px; }
+    .esd-cases { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .esd-c { background: #fff; border: 1px solid #e5edf4; border-radius: 16px; padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; }
+    .esd-tag { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: 12px; background: #e8f4fb; color: var(--ay-dark); font-size: 12px; font-weight: 700; }
+    .esd-tag svg { width: 13px; height: 13px; color: var(--ay-primary); }
+    .esd-big { display: flex; align-items: baseline; gap: 12px; }
+    .esd-big b { font-size: 40px; line-height: 1; font-weight: 800; color: var(--ay-primary); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .esd-big span { font-size: 15px; font-weight: 700; color: var(--ay-dark); line-height: 1.3; }
+    .esd-c > p { margin: 0; font-size: 13.5px; line-height: 1.45; color: #4b5563; }
+    .esd-n { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .esd-n > div { background: #f5f8fb; border-radius: 10px; padding: 8px 12px; }
+    .esd-n b { display: block; font-size: 22px; font-weight: 800; color: var(--ay-dark); font-variant-numeric: tabular-nums; }
+    .esd-n span { font-size: 12.5px; color: #4b5563; }
+    .esd-ex { display: flex; gap: 8px; align-items: flex-start; font-size: 12.5px; line-height: 1.45; color: #4b5563; border-top: 1px solid #eef2f6; padding-top: 9px; }
+    .esd-ex svg { width: 15px; height: 15px; flex: none; color: var(--ay-gray); margin-top: 1px; }
+    .esd-tl { display: flex; flex-direction: column; gap: 7px; }
+    .esd-tl > div { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; }
+    .esd-tl i.dot { width: 26px; height: 26px; border-radius: 50%; background: #f5f8fb; display: grid; place-items: center; }
+    .esd-tl i.dot svg { width: 14px; height: 14px; color: var(--ay-dark); }
+    .esd-tl b { display: block; font-size: 13.5px; font-weight: 800; color: var(--ay-dark); }
+    .esd-tl span { font-size: 12.5px; color: #4b5563; line-height: 1.4; }
+    .esd-fix { display: grid; grid-template-columns: auto repeat(3, minmax(0, 1fr)); gap: 12px; align-items: stretch; margin-top: 14px; }
+    .esd-fix > h3 { margin: 0; align-self: center; font-size: 15px; font-weight: 800; color: var(--ay-dark); padding-right: 4px; }
+    .esd-fix > div { background: #eaf3fc; border-radius: 12px; padding: 10px 14px; }
+    .esd-fix > div.new { background: #fff; border: 1.5px solid var(--ay-primary); }
+    .esd-fix b { display: block; font-size: 13.5px; font-weight: 800; color: var(--ay-dark); }
+    .esd-fix span { font-size: 12px; color: #4b5563; }
+    .esd-fix em { font-style: normal; display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 9px; background: var(--ay-primary); color: #fff; font-size: 10.5px; font-weight: 700; vertical-align: 2px; }
+    .esd-src { margin: 10px 0 0; font-size: 11px; color: var(--ay-gray); }
+    .slide[data-pm="cas"] .slide-inner.insights { padding-top: 120px; }
+    .cas-tl { position: relative; }
+    .cas-tl::before { content: ""; position: absolute; left: 18px; top: 20px; bottom: 30px; border-left: 2px solid #d5e3ef; }
+    .cas-e { position: relative; display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 14px; padding: 8px 0; }
+    .cas-e > i { width: 38px; height: 38px; border-radius: 50%; background: #eaf3fc; color: var(--ay-primary); display: flex; align-items: center; justify-content: center; }
+    .cas-e > i svg { width: 18px; height: 18px; }
+    .cas-e.bad > i { background: #fdecec; color: #b91c1c; }
+    .cas-e.good > i { background: #d5f2e6; color: #076b54; }
+    .cas-e small { display: block; font-size: 12px; font-weight: 700; color: var(--ay-gray); }
+    .cas-e b { display: block; font-size: 16px; font-weight: 800; color: var(--ay-dark); line-height: 1.25; }
+    .cas-e span { font-size: 13px; color: #4b5563; }
+    .cas-q { display: flex; flex-direction: column; gap: 16px; justify-content: center; }
+    .cas-q > div { border-radius: 14px; padding: 20px 22px; background: #fbf1f1; }
+    .cas-q > div.yes { background: #ebf7f1; }
+    .cas-q small { display: block; font-size: 14px; font-weight: 700; color: #b91c1c; }
+    .cas-q .yes small { color: #076b54; }
+    .cas-q b { display: block; margin: 4px 0 6px; font-size: 28px; font-weight: 800; color: var(--ay-dark); line-height: 1.15; }
+    .cas-q span { font-size: 14px; line-height: 1.5; color: #374151; }
+    .cas-src { grid-column: 1 / -1; margin: 0; font-size: 11.5px; color: var(--ay-gray); }
+    .cut-src { margin: 12px 0 0; font-size: 11.5px; color: var(--ay-gray); }
     .slide[data-pm="rq-src"] .slide-inner { padding-top: 98px; }
     .slide[data-pm="rq-src"] .rq-col { height: 412px; gap: 8px; }
     .slide[data-pm="rq-src"] .rs-pick { padding: 8px 16px 9px; }
@@ -2171,7 +2263,7 @@
         <div class="cover-left">
           <div class="cover-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
           <h1 class="cover-title">Exigences</h1>
-          <p class="cover-subtitle">Huit décisions pour mesurer la contribution marketing</p>
+          <p class="cover-subtitle">Dix décisions pour mesurer la contribution marketing</p>
           <p class="cover-credit">José J Encarnación Saiter | Marketing France · 2026-10</p>
         </div>
         <div class="cover-right">
@@ -2184,8 +2276,8 @@
     <section class="slide" data-chapter="precisions">
       <div class="slide-inner insights">
         <h1 class="slide-title compact">Exigences</h1>
-        <div class="prc five seven">
-          <div class="kr pmk-in" style="--d:0.20s"><div class="prc-ic"><i data-lucide="lock"></i></div><div class="kl"><b>Exigence 1</b> · l'influence</div><div class="kh">Influence figée</div><div class="ks">Une campagne venue après la création de l'opportunité n'est pas ajoutée à son influence.</div></div>
+        <div class="prc five ten">
+          <div class="kr pmk-in" style="--d:0.20s"><div class="prc-ic"><i data-lucide="lock"></i></div><div class="kl"><b>Exigence 1</b> · l'influence<span class="rq-conf">Mise à jour</span></div><div class="kh">Influence figée</div><div class="ks">Une campagne venue après la création de l'opportunité n'est pas ajoutée à son influence.</div></div>
           <div class="kr pmk-in" style="--d:0.40s"><div class="prc-ic"><i data-lucide="merge"></i></div><div class="kl"><b>Exigence 2</b> · l'origine</div><div class="kh">Les UTM remplissent l'Origine</div><div class="ks">Une table de référence traduit chaque paire UTM en Origine, un seul processus à maintenir au lieu de deux.</div></div>
           <div class="kr pmk-in" style="--d:0.60s"><div class="prc-ic"><i data-lucide="circle-check"></i></div><div class="kl"><b>Exigence 3</b> · la conversion</div><div class="kh">Chaque conversion a son opportunité</div><div class="ks">La case « Ne pas créer d'opportunité » disparaît, chaque lead converti en ouvre une.</div></div>
           <div class="kr pmk-in" style="--d:0.80s"><div class="prc-ic"><i data-lucide="calendar-check"></i></div><div class="kl"><b>Exigence 4</b> · l'influence</div><div class="kh">Un événement rejoint sa campagne</div><div class="ks">Un flow ajoute la personne à la campagne de l'événement, et la campagne compte dans l'influence.</div></div>
@@ -2193,6 +2285,8 @@
           <div class="kr pmk-in" style="--d:1.20s"><div class="prc-ic"><i data-lucide="layers"></i></div><div class="kl"><b>Exigence 6</b> · les sources</div><div class="kh">Quatre sources de lead</div><div class="ks">Chaque campagne choisit Marketing, Partenaire, Sales ou Telepro, le canal reste dans les UTM.</div></div>
           <div class="kr pmk-in" style="--d:1.40s"><div class="prc-ic"><i data-lucide="wallet"></i></div><div class="kl"><b>Exigence 7</b> · les budgets</div><div class="kh">Budgets sur le TCV influencé</div><div class="ks">Dès le 1er janvier, chaque département sous le total S&amp;M calcule son ROI sur son TCV influencé, plus sur le TCV total.</div></div>
           <div class="kr pmk-in" style="--d:1.60s"><div class="prc-ic"><i data-lucide="history"></i></div><div class="kl"><b>Exigence 8</b> · l'activité</div><div class="kh">L'activité d'un lead remonte au compte</div><div class="ks">Les événements d'un lead rattaché à un compte s'affichent dans l'historique du compte, sans conversion.</div></div>
+          <div class="kr pmk-in" style="--d:1.80s"><div class="prc-ic"><i data-lucide="calendar-sync"></i></div><div class="kl"><b>Exigence 9</b> · la campagne</div><div class="kh">Un rendez-vous garde sa campagne</div><div class="ks">Le flow remplit la campagne seulement si elle est vide, il ne remplace plus celle qu'on a choisie.</div></div>
+          <div class="kr pmk-in" style="--d:2.00s"><div class="prc-ic"><i data-lucide="calendar-clock"></i></div><div class="kl"><b>Exigence 10</b> · l'influence</div><div class="kh">Une date de signature à jour</div><div class="ks">Une opportunité ouverte garde une Estimated Sign Date à venir, sinon ses nouvelles campagnes ne comptent pas.</div></div>
         </div>
       </div>
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
@@ -2200,9 +2294,10 @@
 
     <section class="slide" data-chapter="precisions" data-pm="ltv">
       <div class="kr-badge">
-        <div class="kl"><b>Exigence 1</b> · l'influence</div>
+        <div class="kl"><b>Exigence 1</b> · l'influence<button type="button" class="rq-conf rq-more" aria-expanded="false" aria-controls="rq1-upd">Mise à jour<i data-lucide="chevron-down"></i></button></div>
         <div class="kh">Influence figée</div>
         <div class="ks">Une campagne venue après la création de l'opportunité n'est pas ajoutée à son influence.</div>
+        <div class="rq-upd" id="rq1-upd" hidden><small>Mise à jour · 11 déc. 2026</small><b>Abandonnée dans Salesforce</b><span>Aucun réglage ne fige l'influence à la création. L'ancien Campaign Influence 1.0 le faisait, mais il ne marche que dans Salesforce Classic, et y revenir effacerait nos données d'influence.</span></div>
       </div>
       <div class="slide-inner insights">
         <div class="rq">
@@ -2218,6 +2313,47 @@
             <span class="sfm-down pmk-fade" style="--d:6.2s">&darr;</span>
             <div class="sfo sm2 pmk-lit" style="--d:6.3s"><div class="sfo-h"><span class="sfo-ic"><i data-lucide="crown"></i></span><div><div class="sfo-k">Opportunité #2</div><div class="sfo-n">Entreprise SA</div><div class="sfo-s">upsell · 30&nbsp;000&nbsp;€ · <span class="ltv-born">créée le 15 juin 2027</span></div></div></div><div class="sfo-lh ltv-lh"><span>Campaign Influence (2)</span></div><div class="sfo-list"><div class="sfo-r pmk-row" style="--d:6.60s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Webinaire 2027</span><em>févr. 2027</em></div><div class="sfo-r pmk-row" style="--d:6.80s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Petit-déjeuner client</span><em>avr. 2027</em></div></div></div>
           </div>
+        </div>
+      </div>
+      <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+    </section>
+
+    <!-- ========== REQUIREMENT 1, UPDATE · THE CUTOFF HAPPENS IN POWER BI (marketing record type, France deals created since 2026-01-01, executeQueries on the production model, 2026-12-11. Bars are opportunity counts. No P2 date counts as before P2. The lost share is the kept campaigns' percentages re-based to 100) ========== -->
+    <section class="slide" data-chapter="precisions" data-pm="cut">
+      <div class="kr-badge">
+        <div class="kl"><b>Exigence 1</b> · mise à jour</div>
+        <div class="kh">La coupure se fait dans Power BI</div>
+        <div class="ks">La production garde toutes les campagnes jusqu'à la signature, le rapport choisit où couper.</div>
+      </div>
+      <div class="slide-inner insights">
+        <div class="cut">
+          <h2 class="pmk-in" style="--d:.2s">Testé sur les données de production, chaque coupure marche</h2>
+          <div class="cut-r th"><span>Une campagne compte jusqu'à</span><span>Opportunités influencées</span><span>TCV influencé</span></div>
+          <div class="cut-r cur pmk-in" style="--d:0.50s"><div class="cut-n"><b>La création</b><span>KR2 actuel</span></div><div class="cut-bar"><i style="--w:80.9"></i><b>1 391</b></div><div class="cut-v">46,1 M€</div></div>
+          <div class="cut-r  pmk-in" style="--d:0.75s"><div class="cut-n"><b>La fin de P0</b><span></span></div><div class="cut-bar"><i style="--w:85.8"></i><b>1 476</b></div><div class="cut-v">47,2 M€</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.00s"><div class="cut-n"><b>La fin de P1</b><span></span></div><div class="cut-bar"><i style="--w:91.5"></i><b>1 574</b></div><div class="cut-v">50,3 M€</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.25s"><div class="cut-n"><b>La fin de P2</b><span></span></div><div class="cut-bar"><i style="--w:96.4"></i><b>1 658</b></div><div class="cut-v">52,2 M€</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.50s"><div class="cut-n"><b>La fin de P3</b><span></span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1 720</b></div><div class="cut-v">53,4 M€*</div></div>
+          <div class="cut-r prod pmk-in" style="--d:1.50s"><div class="cut-n"><b>La signature (P4)</b><span>Production, sans coupure</span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1 720</b></div><div class="cut-v">53,1 M€</div></div>
+          <div class="cut-b"><div class="pmk-in" style="--d:1.9s"><b><i data-lucide="database"></i>La production ne change pas</b><span>Elle garde chaque campagne avec sa date, jusqu'à P4.</span></div><div class="pmk-in" style="--d:2.2s"><b><i data-lucide="sliders-horizontal"></i>Nous décidons la coupure</b><span>Un changement de règle dans le rapport, sans toucher à Salesforce.</span></div><div class="pmk-in" style="--d:2.5s"><b><i data-lucide="circle-check"></i>La part coupée revient</b><span>Chaque campagne gardée reprend la part des campagnes coupées, comme Salesforce l'aurait divisée.</span></div></div>
+          <p class="cut-src">Opportunités France créées en 2026 avec une campagne marketing, TCV partagé. Modèle Power BI de production, 11 déc. 2026.<br>* La fin de P3 dépasse la signature, car la part des campagnes coupées, marketing ou non, revient aux campagnes gardées.</p>
+        </div>
+      </div>
+      <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+    </section>
+
+    <!-- ========== A REAL CASE FOR THE CUTOFF (its client stays unnamed because the page is public to anyone with the link) ========== -->
+    <section class="slide" data-chapter="precisions" data-pm="cas">
+      <div class="kr-badge">
+        <div class="kl"><b>Exemple</b> · un cas réel</div>
+        <div class="kh">À P0, la création coupe trop tôt</div>
+        <div class="ks">Une opportunité ouverte en juin, toujours à P0 en décembre. Le contact a rejoint trois campagnes.</div>
+      </div>
+      <div class="slide-inner insights">
+        <div class="cas">
+          <div class="cas-tl"><div class="cas-e  pmk-in" style="--d:0.30s"><i><i data-lucide="phone"></i></i><div><small>15 avril 2026</small><b>Télémarketing</b><span>Avant la création</span></div></div><div class="cas-e  pmk-in" style="--d:0.65s"><i><i data-lucide="crown"></i></i><div><small>18 juin 2026</small><b>Opportunité créée</b><span>Elle est encore à P0</span></div></div><div class="cas-e bad pmk-in" style="--d:1.00s"><i><i data-lucide="calendar-x"></i></i><div><small>31 octobre 2026</small><b>Estimated Sign Date passée</b><span>Personne ne l'a changée</span></div></div><div class="cas-e bad pmk-in" style="--d:1.35s"><i><i data-lucide="file-text"></i></i><div><small>1er décembre 2026</small><b>Livre blanc téléchargé</b><span>Ignoré par Salesforce</span></div></div><div class="cas-e bad pmk-in" style="--d:1.70s"><i><i data-lucide="video"></i></i><div><small>2 décembre 2026</small><b>Webinaire suivi</b><span>Ignoré par Salesforce</span></div></div><div class="cas-e good pmk-in" style="--d:2.05s"><i><i data-lucide="calendar-check"></i></i><div><small>11 décembre 2026</small><b>Date repoussée au 31 déc.</b><span>Les deux campagnes reviennent à la même seconde</span></div></div></div>
+          <div class="cas-q"><div class="no pmk-in" style="--d:2.7s"><small>KR2 coupé à la création</small><b>1 campagne sur 3</b><span>Le livre blanc et le webinaire ne comptent pas, alors que rien n'est encore vendu.</span></div><div class="yes pmk-in" style="--d:3.3s"><small>KR2 coupé à la fin de P0</small><b>3 campagnes sur 3</b><span>Tout ce qui a nourri l'opportunité avant P1 compte, à 33 % chacune.</span></div></div>
+          <p class="cas-src">Cas réel, Salesforce, lu le 11 déc. 2026.</p>
         </div>
       </div>
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
@@ -2430,6 +2566,89 @@
             <div class="sl sl-page pmk-in" style="--d:5.2s"><div class="sl-win"><div class="sl-rh"><span class="sfc-ic acct"><i data-lucide="building-2"></i></span><div><div class="sl-ot">Compte</div><div class="sl-on">Durand Industrie</div></div></div><div class="sl-tabs"><span class="on">Associé</span><span>Détails</span></div></div><div class="ev-rls"><div class="sl-rl"><div class="sl-rlh"><span class="sfc-ic lead"><i data-lucide="user-plus"></i></span>Leads (1)</div><div class="sl-tr"><a>Paul Durand</a><span>Ouvert</span></div></div><div class="sl-rl"><div class="sl-rlh"><span class="sfc-ic evt"><i data-lucide="calendar"></i></span>Historique des activités (1)</div><div class="sl-tr pmk-row" style="--d:5.7s"><a>Rendez-vous</a><span>Paul Durand</span></div></div></div></div>
             <span class="ev-note pmk-pop" style="--d:6.2s"><i data-lucide="circle-check"></i>Converti quand il est qualifié, pas pour être vu</span>
           </div>
+        </div>
+      </div>
+      <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+    </section>
+
+    <!-- ========== REQUIREMENT 9 · A MEETING KEEPS ITS CAMPAIGN (the flow EVENT_on_WhoId_attach_Primary_Campaign and its Task twin overwrite Primary Campaign Source on create; figure measured in Salesforce on 2026-12-11) ========== -->
+    <section class="slide" data-chapter="precisions" data-pm="rq-ev">
+      <div class="kr-badge">
+        <div class="kl"><b>Exigence 9</b> · la campagne</div>
+        <div class="kh">Un rendez-vous garde sa campagne</div>
+        <div class="ks">Le flow remplit la campagne seulement si elle est vide, il ne remplace plus celle qu'on a choisie.</div>
+      </div>
+      <div class="slide-inner insights">
+        <div class="rq">
+          <div class="rq-col now pmk-in" style="--d:.1s">
+            <div class="rq-story pmk-fade" style="--d:.3s"><span class="rq-tag now"><i data-lucide="circle-alert"></i>Aujourd'hui</span>Le commercial choisit la campagne, puis un flow pose la dernière de Claire Martin, champ vide ou déjà rempli.</div>
+            <div class="sl sl-modal pmk-in" style="--d:.5s"><div class="sl-mh">Nouvel événement</div><div class="ev-grid"><div class="ev-f"><span>Objet</span><span class="sl-in"><span class="pmk-type" style="--d:.9s; --t:.35s; --n:11">Rendez-vous</span></span></div><div class="ev-f"><span>Nom</span><span class="sl-in"><span class="sl-pill pmk-pop" style="--d:1.3s"><i class="sfc-ic contact"><i data-lucide="contact"></i></i>Claire Martin</span></span></div><div class="ev-f"><span>Début</span><span class="sl-in"><span class="pmk-fade" style="--d:1.6s">12/03/2026 10:00</span></span></div><div class="ev-f hl"><span>Source de campagne principale</span><span class="sl-in"><span class="sl-pill pmk-pop" style="--d:1.9s"><i class="sfc-ic camp"><i data-lucide="megaphone"></i></i>Webinaire AT/MP</span></span></div></div><div class="sl-mf"><span class="sl-btn neutral">Annuler</span><span class="sl-btn brand pmk-press" style="--d:2.4s">Enregistrer</span></div></div>
+            <div class="sl sl-page pmk-in" style="--d:2.7s"><div class="sl-win"><div class="sl-rh"><span class="sfc-ic evt"><i data-lucide="calendar"></i></span><div><div class="sl-ot">Événement</div><div class="sl-on">Rendez-vous · Claire Martin</div></div></div><div class="sl-tabs"><span>Associé</span><span class="on">Détails</span></div><div class="sl-grid"><div class="sl-f"><span>Source de campagne principale · choisie</span><b class="">Webinaire AT/MP</b></div><div class="sl-f pmk-fade" style="--d:3.2s"><span>Source de campagne principale · enregistrée</span><b class="empty">Livre blanc</b></div></div></div></div>
+            <div class="rq-fact pmk-in" style="--d:3.5s"><b>6 732 sur 10 930</b><span>événements France 2026 portent la dernière campagne de la personne, celle du flow</span></div>
+          </div>
+          <div class="rq-mid"><span class="aa pmk-fade" style="--d:4.2s">&rarr;</span></div>
+          <div class="rq-col fix pmk-in" style="--d:4.2s">
+            <div class="rq-story pmk-fade" style="--d:4.4s"><span class="rq-tag fix"><i data-lucide="circle-check"></i>Exigence</span>Le flow vérifie d'abord le champ. Une campagne choisie reste, un champ vide reçoit la dernière campagne.</div>
+            <div class="sl ev-canvas pmk-in" style="--d:4.5s"><div class="ev-cvh"><i data-lucide="workflow"></i>Flow · Événement ou tâche enregistré</div><div class="ev-cvb"><div class="sl-node pmk-pop" style="--d:4.7s"><span class="sl-ni start"><i data-lucide="play"></i></span><div><small>Début</small><b>Événement ou tâche créé</b></div></div><div class="sl-conn pmk-fade" style="--d:4.9s"></div><div class="sl-node pmk-pop" style="--d:5.0s"><span class="sl-ni dec"><i data-lucide="split"></i></span><div><small>Décision</small><b>Source de campagne vide ?</b></div></div><div class="sl-conn pmk-fade" style="--d:5.2s"></div><div class="sl-node pmk-pop" style="--d:5.3s"><span class="sl-ni rec"><i data-lucide="file-plus"></i></span><div><small>Si vide seulement</small><b>Poser la dernière campagne</b></div></div></div></div>
+            <div class="sl sl-page pmk-in" style="--d:5.7s"><div class="sl-win"><div class="sl-rh"><span class="sfc-ic evt"><i data-lucide="calendar"></i></span><div><div class="sl-ot">Événement</div><div class="sl-on">Rendez-vous · Claire Martin</div></div></div><div class="sl-tabs"><span>Associé</span><span class="on">Détails</span></div><div class="sl-grid"><div class="sl-f"><span>Source de campagne principale · choisie</span><b class="">Webinaire AT/MP</b></div><div class="sl-f pmk-fade" style="--d:6.1s"><span>Source de campagne principale · enregistrée</span><b class="ok">Webinaire AT/MP</b></div></div></div></div>
+            <span class="ev-note pmk-pop" style="--d:6.5s"><i data-lucide="circle-check"></i>La campagne choisie reste</span>
+          </div>
+        </div>
+      </div>
+      <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+    </section>
+
+    <!-- ========== REQUIREMENT 10 · AN UP-TO-DATE SIGN DATE (Salesforce stops adding campaigns once CloseDate has passed, even on an open opportunity; FR 2026 campaigns except Email and Newsletter, measured on 2026-12-11) ========== -->
+    <section class="slide" data-chapter="precisions" data-pm="rq-cd">
+      <div class="kr-badge">
+        <div class="kl"><b>Exigence 10</b> · l'influence</div>
+        <div class="kh">Une date de signature à jour</div>
+        <div class="ks">Une opportunité ouverte garde une Estimated Sign Date à venir, sinon ses nouvelles campagnes ne comptent pas.</div>
+      </div>
+      <div class="slide-inner insights">
+        <div class="rq">
+          <div class="rq-col now pmk-in" style="--d:.1s">
+            <div class="rq-story pmk-fade" style="--d:.3s"><span class="rq-tag now"><i data-lucide="circle-alert"></i>Aujourd'hui</span>L'opportunité est encore ouverte, mais sa date est passée. Claire Martin rejoint deux campagnes, aucune ne compte.</div>
+            <div class="sfo pmk-lit" style="--d:0.5s"><div class="sfo-h"><span class="sfo-ic"><i data-lucide="crown"></i></span><div><div class="sfo-k">Opportunité · P0 · ouverte</div><div class="sfo-n">Entreprise SA</div><div class="sfo-s">Estimated Sign Date · <b>31 oct. 2026</b></div></div></div><div class="sfo-lh ltv-lh"><span>Campaign Influence (1)</span><span class="ltv-open pmk-pop" style="--d:1.4s">Date passée</span></div><div class="sfo-list"><div class="sfo-r pmk-row" style="--d:0.8s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Télémarketing</span><em>avr. 2026 · 100 %</em></div><div class="sfo-mk pmk-fade" style="--d:1.2s"><span>Date passée · 31 oct. 2026</span></div><div class="sfo-r pmk-row ltv-no" style="--d:1.6s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Livre blanc</span><em>1 déc. 2026 · non comptée</em></div><div class="sfo-r pmk-row ltv-no" style="--d:2.0s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Webinaire</span><em>2 déc. 2026 · non comptée</em></div></div></div>
+            <div class="rq-fact pmk-in" style="--d:2.8s"><b>132 sur 1 057</b><span>opportunités ouvertes liées à une campagne France 2026 en perdent au moins une, date passée</span></div>
+          </div>
+          <div class="rq-mid"><span class="aa pmk-fade" style="--d:4.2s">&rarr;</span></div>
+          <div class="rq-col fix pmk-in" style="--d:4.2s">
+            <div class="rq-story pmk-fade" style="--d:4.4s"><span class="rq-tag fix"><i data-lucide="circle-check"></i>Exigence</span>Le commercial tient la date à jour, une alerte le prévient dès qu'elle passe. Les campagnes manquantes reviennent.</div>
+            <div class="sfo pmk-lit" style="--d:4.6s"><div class="sfo-h"><span class="sfo-ic"><i data-lucide="crown"></i></span><div><div class="sfo-k">Opportunité · P0 · ouverte</div><div class="sfo-n">Entreprise SA</div><div class="sfo-s">Estimated Sign Date · <b>31 déc. 2026</b></div></div></div><div class="sfo-lh ltv-lh"><span>Campaign Influence (3)</span><span class="ltv-flock pmk-pop" style="--d:5.5s">Date à jour</span></div><div class="sfo-list"><div class="sfo-r pmk-row" style="--d:4.9s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Télémarketing</span><em>avr. 2026 · 33 %</em></div><div class="sfo-r pmk-row" style="--d:5.2s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Livre blanc</span><em>1 déc. 2026 · 33 %</em></div><div class="sfo-r pmk-row" style="--d:5.5s"><span><i class="pmk-camp"><i data-lucide="megaphone"></i></i>Webinaire</span><em>2 déc. 2026 · 33 %</em></div></div></div>
+            <span class="ev-note pmk-pop" style="--d:6.3s"><i data-lucide="circle-check"></i>S'arrête à la signature (P4), à la perte ou à cette date</span>
+          </div>
+        </div>
+      </div>
+      <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
+    </section>
+
+    <!-- ========== THE ESTIMATED SIGN DATE, TWO CASES (figures from src/sign_date_impact.py; the example deal stays unnamed because the page is public to anyone with the link) ========== -->
+    <section class="slide" data-chapter="precisions" data-pm="esd">
+      <div class="kr-badge">
+        <div class="kl"><b>Exemple</b> · la date de signature</div>
+        <div class="kh">Une date passée cache l'influence</div>
+        <div class="ks">L'Estimated Sign Date devient juste à la signature. Tant qu'elle est passée, les nouvelles campagnes ne comptent pas.</div>
+      </div>
+      <div class="slide-inner insights">
+        <div class="esd">
+          <div class="esd-cases">
+            <div class="esd-c pmk-in" style="--d:.2s">
+              <span class="esd-tag"><i data-lucide="eye-off"></i>Cas 1 · le pipeline qu'on ne voit pas</span>
+              <div class="esd-big"><b>386</b><span>opportunités ouvertes ont une date passée</span></div>
+              <p>Elles pèsent 6,2&nbsp;M€ de pipeline et ne reçoivent plus aucune campagne.</p>
+              <div class="esd-n"><div class="pmk-in" style="--d:.6s"><b>61</b><span>ont déjà perdu une campagne marketing</span></div><div class="pmk-in" style="--d:.8s"><b>27</b><span>n'ont plus aucune influence</span></div></div>
+              <div class="esd-ex pmk-in" style="--d:1.0s"><i data-lucide="file-search"></i><span>Une opportunité de 40&nbsp;000&nbsp;€ à P0 a une date passée depuis août 2025. Son contact rejoint une campagne en juillet 2026, et l'influence reste à zéro.</span></div>
+            </div>
+            <div class="esd-c pmk-in" style="--d:1.2s">
+              <span class="esd-tag"><i data-lucide="clock"></i>Cas 2 · l'influence qui arrive en retard</span>
+              <div class="esd-big"><b>5&nbsp;001 sur 5&nbsp;362</b><span>opportunités signées portent le vrai jour de signature</span></div>
+              <div class="esd-tl"><div class="pmk-in" style="--d:1.60s"><i class="dot"><i data-lucide="calendar-x"></i></i><div><b>Ouverte, date passée</b><span>La campagne manque et le KR2 est trop bas.</span></div></div><div class="pmk-in" style="--d:1.95s"><i class="dot"><i data-lucide="circle-check"></i></i><div><b>Signée</b><span>La date est corrigée et la campagne revient, 312 fois sur 313.</span></div></div><div class="pmk-in" style="--d:2.30s"><i class="dot"><i data-lucide="trending-up"></i></i><div><b>Les mois passés montent</b><span>Le chiffre d'un mois change quand ses opportunités se signent.</span></div></div></div>
+              <div class="esd-ex pmk-in" style="--d:2.6s"><i data-lucide="info"></i><span>Le KR2 officiel, coupé à la création, n'est pas touché. Une coupure à P0 ou plus tard l'est.</span></div>
+            </div>
+          </div>
+          <div class="esd-fix"><h3 class="pmk-in" style="--d:2.8s">La solution</h3><div class="pmk-in" style="--d:2.90s"><b>Une date toujours à venir</b><span>Exigence 10</span></div><div class="pmk-in" style="--d:3.20s"><b>Une alerte quand elle passe</b><span>Exigence 10</span></div><div class="pmk-in new" style="--d:3.50s"><b>Fermer les opportunités mortes<em>Nouveau</em></b><span>299 des 386 sont encore à P0</span></div></div>
+          <p class="esd-src">Opportunités France créées depuis 2025, hors compte AYMING. Salesforce, lu le 12 déc. 2026.</p>
         </div>
       </div>
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
@@ -3128,6 +3347,24 @@
           if (!s.classList.contains('active') && s.classList.contains(s.dataset.go)) s.classList.remove(s.dataset.go);
         }).observe(s, { attributes: true, attributeFilter: ['class'] });
       });
+    })();
+  </script>
+  <script>
+    /* Requirement 1 update: the badge opens its explanation. The click stays here, so the deck does not advance; a click elsewhere, Escape or leaving the slide closes it */
+    (function () {
+      var b = document.querySelector('.rq-more'), p = document.getElementById('rq1-upd');
+      if (!b || !p) return;
+      var slide = p.closest('.slide');
+      function set(open) { p.hidden = !open; b.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+      /* on window and in capture, so it runs before the two-step script and the engine's click to advance */
+      window.addEventListener('click', function (e) {
+        if (b.contains(e.target)) { set(p.hidden); b.blur(); }
+        else if (p.hidden) return;
+        else if (!p.contains(e.target)) set(false);
+        e.stopImmediatePropagation(); e.preventDefault();
+      }, true);
+      window.addEventListener('keydown', function (e) { if (!p.hidden && e.key === 'Escape') { set(false); e.stopImmediatePropagation(); e.preventDefault(); } }, true);
+      new MutationObserver(function () { if (!slide.classList.contains('active')) set(false); }).observe(slide, { attributes: true, attributeFilter: ['class'] });
     })();
   </script>
 </body>
