@@ -1477,9 +1477,11 @@
     .cut { width: 100%; max-width: 1100px; margin: 0 auto; text-align: left; }
     .slide[data-pm="cut"] .slide-inner.insights { padding-top: 120px; }
     .cut h2 { margin: 0 0 14px; font-size: 21px; font-weight: 800; color: var(--ay-dark); }
-    .cut-r { display: grid; grid-template-columns: 290px minmax(0, 1fr) 130px; gap: 24px; align-items: center; padding: 11px 18px; border-top: 1px solid #e5edf4; }
+    .cut-r { display: grid; grid-template-columns: 270px minmax(0, 1fr) 180px 160px; gap: 16px; align-items: center; padding: 11px 18px; border-top: 1px solid #e5edf4; }
     .cut-r.th { padding: 0 18px 7px; border-top: 0; font-size: 12px; font-weight: 700; color: var(--ay-gray); }
-    .cut-r > :last-child { text-align: right; }
+    .cut-r > :nth-child(n+3) { text-align: right; }
+    .cut-r.th { align-items: end; } .cut-r.th b { display: block; font-size: 13px; font-weight: 800; color: var(--ay-dark); }
+    .cut-v.sig { color: #076b54; }
     .cut-n b { display: block; font-size: 16px; font-weight: 800; color: var(--ay-dark); }
     .cut-n span { font-size: 12.5px; color: var(--ay-gray); }
     .cut-bar { display: flex; align-items: center; gap: 12px; }
@@ -2665,7 +2667,7 @@
         <div class="an">
           <div class="an-bar"><div class="pmk-in" style="--d:0.2s"><b>21</b><span>delivered</span></div><div class="pmk-in" style="--d:0.4s"><b>7</b><span>withdrawn</span></div><div class="pmk-in" style="--d:0.6s"><b>12</b><span>open</span></div></div>
           <p class="an-src">Requests to the data platform team, as of 13 December 2026</p>
-          <div class="an-cards"><div class="pmk-in" style="--d:0.90s"><span class="an-ic"><i data-lucide="chart-column"></i></span><b>The report is tested</b><p>KR1, KR2 and campaigns read on production data. The official KR2 gives €46.1M.</p><span class="an-pill">Going live is left</span></div><div class="pmk-in" style="--d:1.15s"><span class="an-ic"><i data-lucide="flask-conical"></i></span><b>Three requirements tested</b><p>Origin, event and activity work in pre-production. Conversion is waiting.</p><span class="an-pill">Production is left</span></div><div class="pmk-in" style="--d:1.40s"><span class="an-ic"><i data-lucide="circle-off"></i></span><b>Requirement 1 moves</b><p>Freezing influence is obsolete in Salesforce. The cutoff stays in Power BI, from creation to P4.</p><span class="an-pill">Requirement 1</span></div><div class="pmk-in" style="--d:1.65s"><span class="an-ic"><i data-lucide="ticket"></i></span><b>Six tickets sent</b><p>They bring the contacts, Origin and activities the report still lacks.</p><span class="an-pill">With the data team</span></div></div>
+          <div class="an-cards"><div class="pmk-in" style="--d:0.90s"><span class="an-ic"><i data-lucide="chart-column"></i></span><b>The report is tested</b><p>KR1, KR2 and campaigns read on production data. The official KR2 gives €46.5M.</p><span class="an-pill">Going live is left</span></div><div class="pmk-in" style="--d:1.15s"><span class="an-ic"><i data-lucide="flask-conical"></i></span><b>Three requirements tested</b><p>Origin, event and activity work in pre-production. Conversion is waiting.</p><span class="an-pill">Production is left</span></div><div class="pmk-in" style="--d:1.40s"><span class="an-ic"><i data-lucide="circle-off"></i></span><b>Requirement 1 moves</b><p>Freezing influence is obsolete in Salesforce. The cutoff stays in Power BI, from creation to P4.</p><span class="an-pill">Requirement 1</span></div><div class="pmk-in" style="--d:1.65s"><span class="an-ic"><i data-lucide="ticket"></i></span><b>Six tickets sent</b><p>They bring the contacts, Origin and activities the report still lacks.</p><span class="an-pill">With the data team</span></div></div>
         </div>
       </div>
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
@@ -2717,7 +2719,7 @@
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
     </section>
 
-    <!-- ========== REQUIREMENT 1, UPDATE · THE CUTOFF HAPPENS IN POWER BI (marketing record type, France deals created since 2026-01-01, executeQueries on the production model, 2026-12-11. Bars are opportunity counts. No P2 date counts as before P2. The lost share is the kept campaigns' percentages re-based to 100) ========== -->
+    <!-- ========== REQUIREMENT 1, UPDATE · THE CUTOFF HAPPENS IN POWER BI (every figure from src/influence_cutoffs.py on 2026-12-14, campaign costs counted in Salesforce the same day) ========== -->
     <section class="slide" data-chapter="avancement" data-pm="cut">
       <div class="kr-badge">
         <div class="kl"><b>Moved to Power BI</b><button type="button" class="rq-ref" data-to="q1">See Requirement 1<i data-lucide="arrow-up-right"></i></button></div>
@@ -2727,15 +2729,15 @@
       <div class="slide-inner insights">
         <div class="cut">
           <h2 class="pmk-in" style="--d:.2s">Tested on production data, every cutoff works</h2>
-          <div class="cut-r th"><span>A campaign counts until</span><span>Influenced opportunities</span><span>Influenced TCV</span></div>
-          <div class="cut-r cur pmk-in" style="--d:0.50s"><div class="cut-n"><b>Creation</b><span>KR2 today</span></div><div class="cut-bar"><i style="--w:80.9"></i><b>1,391</b></div><div class="cut-v">€46.1M</div></div>
-          <div class="cut-r  pmk-in" style="--d:0.75s"><div class="cut-n"><b>The end of P0</b><span></span></div><div class="cut-bar"><i style="--w:85.8"></i><b>1,476</b></div><div class="cut-v">€47.2M</div></div>
-          <div class="cut-r  pmk-in" style="--d:1.00s"><div class="cut-n"><b>The end of P1</b><span></span></div><div class="cut-bar"><i style="--w:91.5"></i><b>1,574</b></div><div class="cut-v">€50.3M</div></div>
-          <div class="cut-r  pmk-in" style="--d:1.25s"><div class="cut-n"><b>The end of P2</b><span></span></div><div class="cut-bar"><i style="--w:96.4"></i><b>1,658</b></div><div class="cut-v">€52.2M</div></div>
-          <div class="cut-r  pmk-in" style="--d:1.50s"><div class="cut-n"><b>The end of P3</b><span></span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1,720</b></div><div class="cut-v">€53.4M*</div></div>
-          <div class="cut-r prod pmk-in" style="--d:1.50s"><div class="cut-n"><b>Signature (P4)</b><span>Production, no cutoff</span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1,720</b></div><div class="cut-v">€53.1M</div></div>
-          <div class="cut-b"><div class="pmk-in" style="--d:1.9s"><b><i data-lucide="database"></i>Production does not change</b><span>It keeps every campaign with its date, until P4.</span></div><div class="pmk-in" style="--d:2.2s"><b><i data-lucide="sliders-horizontal"></i>We decide the cutoff</b><span>A rule change in the report, with Salesforce left as it is.</span></div><div class="pmk-in" style="--d:2.5s"><b><i data-lucide="circle-check"></i>The cut share is given back</b><span>Each kept campaign takes back the share of the cut ones, as Salesforce would have split it.</span></div></div>
-          <p class="cut-src">France opportunities created in 2026 with a marketing campaign, shared TCV. Production Power BI model, 11 Dec 2026.<br>* The end of P3 exceeds signature, because the share of the cut campaigns, marketing or not, goes to the kept ones.</p>
+          <div class="cut-r th"><span>A campaign counts until</span><span>Influenced opportunities</span><span><b>Influenced pipeline</b>Shared TCV, for the objective</span><span><b>Of which signed</b>Shared TCV, for ROI</span></div>
+          <div class="cut-r cur pmk-in" style="--d:0.50s"><div class="cut-n"><b>Creation</b><span>KR2 today</span></div><div class="cut-bar"><i style="--w:80.9"></i><b>1,406</b></div><div class="cut-v">€46.5M</div><div class="cut-v sig">€17.4M</div></div>
+          <div class="cut-r  pmk-in" style="--d:0.75s"><div class="cut-n"><b>The end of P0</b><span></span></div><div class="cut-bar"><i style="--w:85.8"></i><b>1,491</b></div><div class="cut-v">€47.5M</div><div class="cut-v sig">€18.2M</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.00s"><div class="cut-n"><b>The end of P1</b><span></span></div><div class="cut-bar"><i style="--w:91.5"></i><b>1,589</b></div><div class="cut-v">€50.7M</div><div class="cut-v sig">€18.2M</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.25s"><div class="cut-n"><b>The end of P2</b><span></span></div><div class="cut-bar"><i style="--w:96.4"></i><b>1,674</b></div><div class="cut-v">€52.6M</div><div class="cut-v sig">€18.5M</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.50s"><div class="cut-n"><b>The end of P3</b><span></span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1,737</b></div><div class="cut-v">€53.8M*</div><div class="cut-v sig">€18.9M*</div></div>
+          <div class="cut-r prod pmk-in" style="--d:1.50s"><div class="cut-n"><b>Signature (P4)</b><span>Production, no cutoff</span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1,737</b></div><div class="cut-v">€53.6M</div><div class="cut-v sig">€18.7M</div></div>
+          <div class="cut-b"><div class="pmk-in" style="--d:1.9s"><b><i data-lucide="trending-up"></i>Why the figure goes up</b><span>Campaigns joined during the sale count too. They bring 331 more opportunities by signature.</span></div><div class="pmk-in" style="--d:2.2s"><b><i data-lucide="sliders-horizontal"></i>We decide the cutoff</b><span>A rule change in the report, with Salesforce left as it is.</span></div><div class="pmk-in" style="--d:2.5s"><b><i data-lucide="receipt"></i>ROI still needs the costs</b><span>35 of 316 France campaigns created in 2026 have a budget, none an actual cost.</span></div></div>
+          <p class="cut-src">France opportunities created in 2026 with a marketing campaign, shared TCV. Signed means at P4 today. Production data, 14 Dec 2026.<br>* The end of P3 exceeds signature, because the share of the cut campaigns, marketing or not, goes to the kept ones.</p>
         </div>
       </div>
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>

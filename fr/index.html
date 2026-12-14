@@ -1477,9 +1477,11 @@
     .cut { width: 100%; max-width: 1100px; margin: 0 auto; text-align: left; }
     .slide[data-pm="cut"] .slide-inner.insights { padding-top: 120px; }
     .cut h2 { margin: 0 0 14px; font-size: 21px; font-weight: 800; color: var(--ay-dark); }
-    .cut-r { display: grid; grid-template-columns: 290px minmax(0, 1fr) 130px; gap: 24px; align-items: center; padding: 11px 18px; border-top: 1px solid #e5edf4; }
+    .cut-r { display: grid; grid-template-columns: 270px minmax(0, 1fr) 180px 160px; gap: 16px; align-items: center; padding: 11px 18px; border-top: 1px solid #e5edf4; }
     .cut-r.th { padding: 0 18px 7px; border-top: 0; font-size: 12px; font-weight: 700; color: var(--ay-gray); }
-    .cut-r > :last-child { text-align: right; }
+    .cut-r > :nth-child(n+3) { text-align: right; }
+    .cut-r.th { align-items: end; } .cut-r.th b { display: block; font-size: 13px; font-weight: 800; color: var(--ay-dark); }
+    .cut-v.sig { color: #076b54; }
     .cut-n b { display: block; font-size: 16px; font-weight: 800; color: var(--ay-dark); }
     .cut-n span { font-size: 12.5px; color: var(--ay-gray); }
     .cut-bar { display: flex; align-items: center; gap: 12px; }
@@ -2665,7 +2667,7 @@
         <div class="an">
           <div class="an-bar"><div class="pmk-in" style="--d:0.2s"><b>21</b><span>livrées</span></div><div class="pmk-in" style="--d:0.4s"><b>7</b><span>retirées</span></div><div class="pmk-in" style="--d:0.6s"><b>12</b><span>ouvertes</span></div></div>
           <p class="an-src">Demandes à l'équipe data plateforme, au 13 décembre 2026</p>
-          <div class="an-cards"><div class="pmk-in" style="--d:0.90s"><span class="an-ic"><i data-lucide="chart-column"></i></span><b>Le rapport est testé</b><p>KR1, KR2 et les campagnes se lisent sur les données de production. Le KR2 officiel donne 46,1 M€.</p><span class="an-pill">Reste la mise en ligne</span></div><div class="pmk-in" style="--d:1.15s"><span class="an-ic"><i data-lucide="flask-conical"></i></span><b>Trois exigences testées</b><p>L'Origine, l'événement et l'activité marchent en préproduction. La conversion attend.</p><span class="an-pill">Reste la production</span></div><div class="pmk-in" style="--d:1.40s"><span class="an-ic"><i data-lucide="circle-off"></i></span><b>L'Exigence 1 change de place</b><p>Figer l'influence est obsolète dans Salesforce. La coupure reste dans Power BI, de la création à P4.</p><span class="an-pill">Exigence 1</span></div><div class="pmk-in" style="--d:1.65s"><span class="an-ic"><i data-lucide="ticket"></i></span><b>Six tickets envoyés</b><p>Ils apportent les contacts, l'Origine et les activités qui manquent encore au rapport.</p><span class="an-pill">Chez l'équipe data</span></div></div>
+          <div class="an-cards"><div class="pmk-in" style="--d:0.90s"><span class="an-ic"><i data-lucide="chart-column"></i></span><b>Le rapport est testé</b><p>KR1, KR2 et les campagnes se lisent sur les données de production. Le KR2 officiel donne 46,5 M€.</p><span class="an-pill">Reste la mise en ligne</span></div><div class="pmk-in" style="--d:1.15s"><span class="an-ic"><i data-lucide="flask-conical"></i></span><b>Trois exigences testées</b><p>L'Origine, l'événement et l'activité marchent en préproduction. La conversion attend.</p><span class="an-pill">Reste la production</span></div><div class="pmk-in" style="--d:1.40s"><span class="an-ic"><i data-lucide="circle-off"></i></span><b>L'Exigence 1 change de place</b><p>Figer l'influence est obsolète dans Salesforce. La coupure reste dans Power BI, de la création à P4.</p><span class="an-pill">Exigence 1</span></div><div class="pmk-in" style="--d:1.65s"><span class="an-ic"><i data-lucide="ticket"></i></span><b>Six tickets envoyés</b><p>Ils apportent les contacts, l'Origine et les activités qui manquent encore au rapport.</p><span class="an-pill">Chez l'équipe data</span></div></div>
         </div>
       </div>
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
@@ -2717,7 +2719,7 @@
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
     </section>
 
-    <!-- ========== REQUIREMENT 1, UPDATE · THE CUTOFF HAPPENS IN POWER BI (marketing record type, France deals created since 2026-01-01, executeQueries on the production model, 2026-12-11. Bars are opportunity counts. No P2 date counts as before P2. The lost share is the kept campaigns' percentages re-based to 100) ========== -->
+    <!-- ========== REQUIREMENT 1, UPDATE · THE CUTOFF HAPPENS IN POWER BI (every figure from src/influence_cutoffs.py on 2026-12-14, campaign costs counted in Salesforce the same day) ========== -->
     <section class="slide" data-chapter="avancement" data-pm="cut">
       <div class="kr-badge">
         <div class="kl"><b>Reprise dans Power BI</b><button type="button" class="rq-ref" data-to="q1">Voir l'Exigence 1<i data-lucide="arrow-up-right"></i></button></div>
@@ -2727,15 +2729,15 @@
       <div class="slide-inner insights">
         <div class="cut">
           <h2 class="pmk-in" style="--d:.2s">Testé sur les données de production, chaque coupure marche</h2>
-          <div class="cut-r th"><span>Une campagne compte jusqu'à</span><span>Opportunités influencées</span><span>TCV influencé</span></div>
-          <div class="cut-r cur pmk-in" style="--d:0.50s"><div class="cut-n"><b>La création</b><span>KR2 actuel</span></div><div class="cut-bar"><i style="--w:80.9"></i><b>1 391</b></div><div class="cut-v">46,1 M€</div></div>
-          <div class="cut-r  pmk-in" style="--d:0.75s"><div class="cut-n"><b>La fin de P0</b><span></span></div><div class="cut-bar"><i style="--w:85.8"></i><b>1 476</b></div><div class="cut-v">47,2 M€</div></div>
-          <div class="cut-r  pmk-in" style="--d:1.00s"><div class="cut-n"><b>La fin de P1</b><span></span></div><div class="cut-bar"><i style="--w:91.5"></i><b>1 574</b></div><div class="cut-v">50,3 M€</div></div>
-          <div class="cut-r  pmk-in" style="--d:1.25s"><div class="cut-n"><b>La fin de P2</b><span></span></div><div class="cut-bar"><i style="--w:96.4"></i><b>1 658</b></div><div class="cut-v">52,2 M€</div></div>
-          <div class="cut-r  pmk-in" style="--d:1.50s"><div class="cut-n"><b>La fin de P3</b><span></span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1 720</b></div><div class="cut-v">53,4 M€*</div></div>
-          <div class="cut-r prod pmk-in" style="--d:1.50s"><div class="cut-n"><b>La signature (P4)</b><span>Production, sans coupure</span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1 720</b></div><div class="cut-v">53,1 M€</div></div>
-          <div class="cut-b"><div class="pmk-in" style="--d:1.9s"><b><i data-lucide="database"></i>La production ne change pas</b><span>Elle garde chaque campagne avec sa date, jusqu'à P4.</span></div><div class="pmk-in" style="--d:2.2s"><b><i data-lucide="sliders-horizontal"></i>Nous décidons la coupure</b><span>Un changement de règle dans le rapport, sans toucher à Salesforce.</span></div><div class="pmk-in" style="--d:2.5s"><b><i data-lucide="circle-check"></i>La part coupée revient</b><span>Chaque campagne gardée reprend la part des campagnes coupées, comme Salesforce l'aurait divisée.</span></div></div>
-          <p class="cut-src">Opportunités France créées en 2026 avec une campagne marketing, TCV partagé. Modèle Power BI de production, 11 déc. 2026.<br>* La fin de P3 dépasse la signature, car la part des campagnes coupées, marketing ou non, revient aux campagnes gardées.</p>
+          <div class="cut-r th"><span>Une campagne compte jusqu'à</span><span>Opportunités influencées</span><span><b>Pipeline influencé</b>TCV partagé, pour l'objectif</span><span><b>Dont signé</b>TCV partagé, pour le ROI</span></div>
+          <div class="cut-r cur pmk-in" style="--d:0.50s"><div class="cut-n"><b>La création</b><span>KR2 actuel</span></div><div class="cut-bar"><i style="--w:80.9"></i><b>1 406</b></div><div class="cut-v">46,5 M€</div><div class="cut-v sig">17,4 M€</div></div>
+          <div class="cut-r  pmk-in" style="--d:0.75s"><div class="cut-n"><b>La fin de P0</b><span></span></div><div class="cut-bar"><i style="--w:85.8"></i><b>1 491</b></div><div class="cut-v">47,5 M€</div><div class="cut-v sig">18,2 M€</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.00s"><div class="cut-n"><b>La fin de P1</b><span></span></div><div class="cut-bar"><i style="--w:91.5"></i><b>1 589</b></div><div class="cut-v">50,7 M€</div><div class="cut-v sig">18,2 M€</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.25s"><div class="cut-n"><b>La fin de P2</b><span></span></div><div class="cut-bar"><i style="--w:96.4"></i><b>1 674</b></div><div class="cut-v">52,6 M€</div><div class="cut-v sig">18,5 M€</div></div>
+          <div class="cut-r  pmk-in" style="--d:1.50s"><div class="cut-n"><b>La fin de P3</b><span></span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1 737</b></div><div class="cut-v">53,8 M€*</div><div class="cut-v sig">18,9 M€*</div></div>
+          <div class="cut-r prod pmk-in" style="--d:1.50s"><div class="cut-n"><b>La signature (P4)</b><span>Production, sans coupure</span></div><div class="cut-bar"><i style="--w:100.0"></i><b>1 737</b></div><div class="cut-v">53,6 M€</div><div class="cut-v sig">18,7 M€</div></div>
+          <div class="cut-b"><div class="pmk-in" style="--d:1.9s"><b><i data-lucide="trending-up"></i>Pourquoi le chiffre monte</b><span>Les campagnes rejointes pendant la vente comptent aussi et ajoutent 331 opportunités.</span></div><div class="pmk-in" style="--d:2.2s"><b><i data-lucide="sliders-horizontal"></i>Nous décidons la coupure</b><span>Un changement de règle dans le rapport, sans toucher à Salesforce.</span></div><div class="pmk-in" style="--d:2.5s"><b><i data-lucide="receipt"></i>Le ROI attend les coûts</b><span>35 des 316 campagnes France créées en 2026 ont un budget, aucune un coût réel.</span></div></div>
+          <p class="cut-src">Opportunités France créées en 2026 avec une campagne marketing, TCV partagé. Signé veut dire à P4 aujourd'hui. Données de production, 14 déc. 2026.<br>* La fin de P3 dépasse la signature, car la part des campagnes coupées, marketing ou non, revient aux campagnes gardées.</p>
         </div>
       </div>
       <div class="company-logo"><img src="https://raw.githubusercontent.com/ayming-france/assets/main/logos/ayming-logo.png" alt="Ayming"></div>
