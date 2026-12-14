@@ -1137,7 +1137,6 @@
     .prc.five { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 20px; max-width: 1100px; }
     .prc.five .kr { grid-column: span 2; height: 194px; padding: 16px 20px; }
     .prc.five .kr:nth-child(4) { grid-column: 2 / span 2; }
-    .prc.six .kr:nth-child(4) { grid-column: span 2; }
     .prc.five .prc-ic { width: 32px; height: 32px; margin-bottom: 8px; }
     .prc.five .prc-ic svg { width: 17px; height: 17px; }
     .prc.five .kl { margin-bottom: 5px; }
@@ -1553,7 +1552,8 @@
     .prc.new .kl { white-space: nowrap; }
     .prc.upd .kl { white-space: nowrap; }
     .prc.upd .at-s.n { background: #fff; }
-    .prc.upd .at-s { margin-left: 8px; padding: 2px 8px; font-size: 10.5px; letter-spacing: 0; }
+    .prc.upd .kr { position: relative; }
+    .prc.upd .at-s { position: absolute; top: 21px; right: 16px; padding: 2px 8px; font-size: 10.5px; letter-spacing: 0; }
     .upd + .an-src { max-width: 1100px; margin: 14px auto 0; text-align: left; }
     .prc.four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 22px; }
     .prc.four .kr { height: 198px; }
@@ -2521,7 +2521,7 @@
     </section>
 
     <!-- ========== REQUIREMENT 6 · FOUR LEAD SOURCES (the campaign record types; the channel stays in the UTMs) ========== -->
-    <section class="slide" data-chapter="precisions" data-pm="rq-src">
+    <section class="slide" data-ref="q6" data-chapter="precisions" data-pm="rq-src">
       <div class="kr-badge">
         <div class="kl"><b>Requirement 6</b> · sources</div>
         <div class="kh">Four lead sources</div>
@@ -2550,7 +2550,7 @@
     </section>
 
     <!-- ========== REQUIREMENT 6 · BUDGETS ON INFLUENCED TCV (the CEO's France example, every department divides the total TCV today) ========== -->
-    <section class="slide" data-chapter="precisions" data-pm="rq-bud">
+    <section class="slide" data-ref="q7" data-chapter="precisions" data-pm="rq-bud">
       <div class="kr-badge">
         <div class="kl"><b>Requirement 7</b> · budgets</div>
         <div class="kh">Budgets on influenced TCV</div>
@@ -2680,14 +2680,16 @@
 
     <section class="slide" data-chapter="avancement" data-pm="av-test">
       <div class="slide-inner insights wide">
-        <h1 class="slide-title compact">Update on six requirements</h1>
-        <div class="prc five six upd">
+        <h1 class="slide-title compact">Update on the eight requirements</h1>
+        <div class="prc five seven upd">
           <div class="kr pmk-in" style="--d:0.20s"><div class="prc-ic"><i data-lucide="lock"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q1">Requirement 1</b> · influence<span class="at-s r">Dropped</span></div><div class="kh">Frozen influence</div><div class="ks">Salesforce goes by the Estimated Sign Date, not the creation. The cutoff is made in Power BI.</div></div>
           <div class="kr pmk-in" style="--d:0.45s"><div class="prc-ic"><i data-lucide="merge"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q2">Requirement 2</b> · origin<span class="at-s w">Blocked</span></div><div class="kh">UTMs fill the Origin</div><div class="ks">The lead gets its Origin, but conversion fails, because the contact and the opportunity lack the same values.</div></div>
           <div class="kr pmk-in" style="--d:0.70s"><div class="prc-ic"><i data-lucide="circle-check"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q3">Requirement 3</b> · conversion<span class="at-s n">To test</span></div><div class="kh">Every conversion has an opportunity</div><div class="ks">The test waits for the conversion error of Requirement 2 to be fixed.</div></div>
           <div class="kr pmk-in" style="--d:0.95s"><div class="prc-ic"><i data-lucide="calendar-check"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q4">Requirement 4</b> · influence<span class="at-s g">Works</span></div><div class="kh">An event joins its campaign</div><div class="ks">The person joins the campaign. The campaign picked is still replaced, see Requirement 9.</div></div>
           <div class="kr pmk-in" style="--d:1.20s"><div class="prc-ic"><i data-lucide="receipt"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q5">Requirement 5</b> · costs<span class="at-s g">Works</span></div><div class="kh">Every campaign carries its cost</div><div class="ks">The budget is becoming a required field on campaigns. It now goes to Databricks, ready for Power BI.</div></div>
-          <div class="kr pmk-in" style="--d:1.45s"><div class="prc-ic"><i data-lucide="history"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q8">Requirement 8</b> · activity<span class="at-s g">Works</span></div><div class="kh">A lead's activity reaches its account</div><div class="ks">The lead's meeting shows on the account. Its campaigns don't yet, see Requirement 11.</div></div>
+          <div class="kr pmk-in" style="--d:1.45s"><div class="prc-ic"><i data-lucide="layers"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q6">Requirement 6</b> · sources<span class="at-s g">Works</span></div><div class="kh">Four lead sources</div><div class="ks">The four record types are live in Salesforce. Partner campaigns still have to move to theirs.</div></div>
+          <div class="kr pmk-in" style="--d:1.70s"><div class="prc-ic"><i data-lucide="wallet"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q7">Requirement 7</b> · budgets<span class="at-s n">In progress</span></div><div class="kh">Budgets on influenced TCV</div><div class="ks">The influence model still has to be finished before it sets the share each department is expected to bring.</div></div>
+          <div class="kr pmk-in" style="--d:1.95s"><div class="prc-ic"><i data-lucide="history"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q8">Requirement 8</b> · activity<span class="at-s g">Works</span></div><div class="kh">A lead's activity reaches its account</div><div class="ks">The lead's meeting shows on the account. Its campaigns don't yet, see Requirement 11.</div></div>
         </div>
         <p class="an-src">Requirements 2, 4 and 8 tested in pre-production, not in production yet as of 13 December 2026.</p>
       </div>

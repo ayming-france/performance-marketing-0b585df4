@@ -1137,7 +1137,6 @@
     .prc.five { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 20px; max-width: 1100px; }
     .prc.five .kr { grid-column: span 2; height: 194px; padding: 16px 20px; }
     .prc.five .kr:nth-child(4) { grid-column: 2 / span 2; }
-    .prc.six .kr:nth-child(4) { grid-column: span 2; }
     .prc.five .prc-ic { width: 32px; height: 32px; margin-bottom: 8px; }
     .prc.five .prc-ic svg { width: 17px; height: 17px; }
     .prc.five .kl { margin-bottom: 5px; }
@@ -1553,7 +1552,8 @@
     .prc.new .kl { white-space: nowrap; }
     .prc.upd .kl { white-space: nowrap; }
     .prc.upd .at-s.n { background: #fff; }
-    .prc.upd .at-s { margin-left: 8px; padding: 2px 8px; font-size: 10.5px; letter-spacing: 0; }
+    .prc.upd .kr { position: relative; }
+    .prc.upd .at-s { position: absolute; top: 21px; right: 16px; padding: 2px 8px; font-size: 10.5px; letter-spacing: 0; }
     .upd + .an-src { max-width: 1100px; margin: 14px auto 0; text-align: left; }
     .prc.four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 22px; }
     .prc.four .kr { height: 198px; }
@@ -2521,7 +2521,7 @@
     </section>
 
     <!-- ========== REQUIREMENT 6 · FOUR LEAD SOURCES (the campaign record types; the channel stays in the UTMs) ========== -->
-    <section class="slide" data-chapter="precisions" data-pm="rq-src">
+    <section class="slide" data-ref="q6" data-chapter="precisions" data-pm="rq-src">
       <div class="kr-badge">
         <div class="kl"><b>Exigence 6</b> · les sources</div>
         <div class="kh">Quatre sources de lead</div>
@@ -2550,7 +2550,7 @@
     </section>
 
     <!-- ========== REQUIREMENT 6 · BUDGETS ON INFLUENCED TCV (the CEO's France example, every department divides the total TCV today) ========== -->
-    <section class="slide" data-chapter="precisions" data-pm="rq-bud">
+    <section class="slide" data-ref="q7" data-chapter="precisions" data-pm="rq-bud">
       <div class="kr-badge">
         <div class="kl"><b>Exigence 7</b> · les budgets</div>
         <div class="kh">Budgets sur le TCV influencé</div>
@@ -2680,14 +2680,16 @@
 
     <section class="slide" data-chapter="avancement" data-pm="av-test">
       <div class="slide-inner insights wide">
-        <h1 class="slide-title compact">Le point sur six exigences</h1>
-        <div class="prc five six upd">
+        <h1 class="slide-title compact">Le point sur les huit exigences</h1>
+        <div class="prc five seven upd">
           <div class="kr pmk-in" style="--d:0.20s"><div class="prc-ic"><i data-lucide="lock"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q1">Exigence 1</b> · l'influence<span class="at-s r">Abandonnée</span></div><div class="kh">Influence figée</div><div class="ks">Salesforce suit l'Estimated Sign Date, pas la création. La coupure se fait dans Power BI.</div></div>
           <div class="kr pmk-in" style="--d:0.45s"><div class="prc-ic"><i data-lucide="merge"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q2">Exigence 2</b> · l'origine<span class="at-s w">Bloquée</span></div><div class="kh">Les UTM remplissent l'Origine</div><div class="ks">Le lead reçoit son Origine, mais la conversion échoue, car le contact et l'opportunité n'ont pas les mêmes valeurs.</div></div>
           <div class="kr pmk-in" style="--d:0.70s"><div class="prc-ic"><i data-lucide="circle-check"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q3">Exigence 3</b> · la conversion<span class="at-s n">À tester</span></div><div class="kh">Chaque conversion a son opportunité</div><div class="ks">Le test attend la correction de l'erreur de conversion de l'Exigence 2.</div></div>
           <div class="kr pmk-in" style="--d:0.95s"><div class="prc-ic"><i data-lucide="calendar-check"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q4">Exigence 4</b> · l'influence<span class="at-s g">Marche</span></div><div class="kh">Un événement rejoint sa campagne</div><div class="ks">La personne rejoint la campagne. Celle qu'on choisit est encore remplacée, voir l'Exigence 9.</div></div>
           <div class="kr pmk-in" style="--d:1.20s"><div class="prc-ic"><i data-lucide="receipt"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q5">Exigence 5</b> · les coûts<span class="at-s g">Marche</span></div><div class="kh">Chaque campagne porte son coût</div><div class="ks">Le budget devient un champ obligatoire sur les campagnes. Il arrive maintenant dans Databricks, prêt pour Power BI.</div></div>
-          <div class="kr pmk-in" style="--d:1.45s"><div class="prc-ic"><i data-lucide="history"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q8">Exigence 8</b> · l'activité<span class="at-s g">Marche</span></div><div class="kh">L'activité d'un lead remonte au compte</div><div class="ks">Le rendez-vous du lead s'affiche sur le compte. Pas encore ses campagnes, voir l'Exigence 11.</div></div>
+          <div class="kr pmk-in" style="--d:1.45s"><div class="prc-ic"><i data-lucide="layers"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q6">Exigence 6</b> · les sources<span class="at-s g">Marche</span></div><div class="kh">Quatre sources de lead</div><div class="ks">Les quatre types de campagne sont en place dans Salesforce. Les campagnes partenaires doivent encore passer sur le leur.</div></div>
+          <div class="kr pmk-in" style="--d:1.70s"><div class="prc-ic"><i data-lucide="wallet"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q7">Exigence 7</b> · les budgets<span class="at-s n">En cours</span></div><div class="kh">Budgets sur le TCV influencé</div><div class="ks">Le modèle d'influence reste à terminer avant de fixer la part attendue de chaque département.</div></div>
+          <div class="kr pmk-in" style="--d:1.95s"><div class="prc-ic"><i data-lucide="history"></i></div><div class="kl"><b role="button" tabindex="0" data-to="q8">Exigence 8</b> · l'activité<span class="at-s g">Marche</span></div><div class="kh">L'activité d'un lead remonte au compte</div><div class="ks">Le rendez-vous du lead s'affiche sur le compte. Pas encore ses campagnes, voir l'Exigence 11.</div></div>
         </div>
         <p class="an-src">Exigences 2, 4 et 8 testées en préproduction, pas encore en production au 13 décembre 2026.</p>
       </div>
